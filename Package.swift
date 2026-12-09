@@ -2,11 +2,11 @@
 
 import PackageDescription
 
-let sdkVersion = "9.15.0"
+let sdkVersion = "10.0.0"
 let baseUrl = "https://adsdk.bing.net/mobile/ios/releases"
 
 let facebookCSRAdapterChecksum = """
-c3ce244fc2863e10089dafa6b8d922726f4e7ef9672022de8c8a4cad2d98478b
+b1396dfde9e2da0dc6b0cebc932ca873404ed0d3f45abf9490b04c8bd1fe29db
 """
 
 let package = Package(
